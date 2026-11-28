@@ -1,0 +1,23 @@
+[
+  {
+    "id": "C1",
+    "station": "Delta",
+    "grade_required": "adapted",
+    "seats": 3,
+    "starts_at": "2026-12-04T14:00:00+08:00"
+  },
+  {
+    "id": "C2",
+    "station": "River",
+    "grade_required": "standard",
+    "seats": 1,
+    "starts_at": "2026-12-07T14:00:00+08:00"
+  },
+  {
+    "id": "C3",
+    "station": "River",
+    "grade_required": "adapted",
+    "seats": 1,
+    "starts_at": "2026-12-07T15:00:00+08:00"
+  }
+]

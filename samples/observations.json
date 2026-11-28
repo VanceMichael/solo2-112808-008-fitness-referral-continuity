@@ -1,0 +1,29 @@
+[
+  {
+    "id": "M1",
+    "resident": "T35",
+    "station": "Delta",
+    "instrument": "G88",
+    "report": "V41",
+    "observed_at": "2026-12-01T14:00:00+08:00",
+    "measurement": 33
+  },
+  {
+    "id": "M2",
+    "resident": "T35",
+    "station": "Delta",
+    "instrument": "G87",
+    "report": "V52",
+    "observed_at": "2026-12-06T19:00:00+08:00",
+    "measurement": 35
+  },
+  {
+    "id": "M3",
+    "resident": "T39",
+    "station": "River",
+    "instrument": "G88D",
+    "report": "V53",
+    "observed_at": "2026-12-01T15:00:00+08:00",
+    "measurement": 28
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "P1",
+    "pass": "Y1",
+    "session": "C1",
+    "status": "claimed",
+    "expiry": "2026-12-04T14:00:00+08:00"
+  },
+  {
+    "id": "P2",
+    "pass": "Y2",
+    "session": "C2",
+    "status": "claimed",
+    "expiry": "2026-12-07T14:00:00+08:00"
+  },
+  {
+    "id": "P3",
+    "pass": "Y1",
+    "session": "C3",
+    "status": "offered",
+    "expiry": "2026-12-06T18:00:00+08:00"
+  }
+]

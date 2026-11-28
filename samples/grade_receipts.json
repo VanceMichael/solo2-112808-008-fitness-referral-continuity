@@ -1,0 +1,26 @@
+[
+  {
+    "id": "R1",
+    "resident": "T35",
+    "report": "V41",
+    "grade": "adapted",
+    "valid_until": "2027-01-15T00:00:00+08:00",
+    "standard": "B2"
+  },
+  {
+    "id": "R2",
+    "resident": "T35",
+    "report": "V52",
+    "grade": "standard",
+    "valid_until": "2027-01-18T00:00:00+08:00",
+    "standard": "B3"
+  },
+  {
+    "id": "R3",
+    "resident": "T39",
+    "report": "V53",
+    "grade": "standard",
+    "valid_until": "2027-01-16T00:00:00+08:00",
+    "standard": "B2"
+  }
+]
